@@ -1,0 +1,11 @@
+= terminology
+
+Terminologies repository for SPLASH
+
+== Repository Organisation
+
+At the top of the repository is a file code_systems.csv. This provides various details for various
+terminology issuers, such as ISO, HL7 etc. For each issuer, there is a directory (lower-case naming),
+containing terminology content files.
+
+

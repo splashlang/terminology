@@ -1,0 +1,251 @@
+concept_id,rubric
+0,próprio
+3,feto
+6,dador
+7,avó materna
+8,avô materno
+9,pai
+10,mãe
+22,companheiro/cônjuge
+23,irmão
+24,irmã
+25,meio-irmão
+26,meia-irmã
+27,irmão(ã)
+28,filho
+29,filha
+31,filho
+36,avô paterno
+37,avó paterna
+38,tio materno
+39,tia materna
+40,tio paterno
+41,tia paterna
+118,Não definido
+119,Concentração
+121,Energia
+122,Comprimento
+123,Intensidade sonora
+124,Massa
+125,Pressão
+126,"Taxa de fluxo, volume"
+127,Temperatura
+128,Tempo
+129,volume
+130,Trabalho
+144,máximo
+145,mínimo
+146,média
+147,alteração
+148,total
+149,variação
+166,cancelar
+189,recém-nascido
+193,não especificado
+194,audiovisual assíncrono; vídeo gravado
+195,audiovisual ao vivo; videoconferência; videofone
+196,vídeo gravado
+197,videofone
+198,videoconferência
+199,áudio assíncrono; ditado; correio de voz
+200,ditado
+201,correio de voz
+202,apenas áudio em directo; telefone; telefone por internet; teleconferência
+203,teleconferência
+204,telefone
+205,telefone por internet
+206,texto assíncrono; correio electrónico; fax; carta; nota manuscrita; mensagem SMS
+207,email
+208,fax/telefax
+209,mensagem SMS
+210,carta impressa/datilografada
+211,nota manuscrita
+212,apenas texto em directo; chat na Internet; chat por SMS; nota escrita interactiva
+213,chat por internet
+214,chat por SMS
+215,nota escrita interactiva
+216,comunicação cara-a-cara
+217,assinatura (cara-a-cara)
+218,assinatura por vídeo
+219,fisicamente presente
+220,fisicamente remoto
+221,texto traduzido
+222,áudio interpretado
+223,comunicação interpretada cara-a-cara
+224,comunicação interpretada por vídeo
+225,cuidados domiciliários
+227,cuidados de emergência
+228,cuidados médicos primários
+229,cuidados de enfermagem primários
+230,cuidados de saúde primários
+231,cuidados de obstetrícia
+232,cuidados médicos secundários
+233,cuidados de enfermagem secundários
+234,cuidados de saúde especializada
+235,cuidados de saúde complementares
+236,cuidados dentários
+237,cuidados em lares residenciais
+238,outros cuidados
+240,assinado
+245,activo
+249,criação
+250,alteração
+251,modificação
+252,síntese
+253,desconhecido
+254,pai/mãe
+255,mãe biológica
+256,pai biológico
+257,primo(a)
+258,mãe adoptiva
+259,pai adoptivo
+260,filho adoptivo
+261,filha adoptiva
+262,madrasta
+263,padrasto
+264,guardião(ã)
+265,coabitante
+267,moda
+268,mediana
+271,sem informação
+272,mascarado
+273,não aplicável
+334,Corrente elétrica
+335,Área
+336,Volume específico
+337,Superfície específica
+338,Velocidade
+339,Aceleração
+340,Momento
+341,"Velocidade, angular"
+342,"Aceleração, angular"
+343,"Momento, angular"
+344,"Momento de inércia, área"
+345,"Momento de inércia, massa"
+346,"Momento, taxa de fluxo"
+347,"Taxa de fluxo, massa"
+348,"Fluxo, massa"
+349,Massa por área
+350,Densidade
+351,"Taxa de fluxo, massa/volume"
+352,"Taxa de fluxo, massa/força"
+354,Peso específico
+355,Força
+356,Tensão superficial
+357,"Força, corpo"
+358,Força por massa
+359,Torque
+360,"Viscosidade, dinâmica"
+361,"Viscosidade, cinemática"
+362,Coeficiente de difusão
+363,Potência
+364,"Energia, linear"
+365,Energia por área
+366,Densidade de energia
+367,"Potência, linear"
+368,Fluxo de potência
+369,Densidade de potência
+370,Energia específica
+371,"Calor específico, gás constante"
+372,Condutividade térmica
+373,Coeficiente de transferência de calor
+374,Potencial eléctrico
+375,Resistência
+377,Intensidade do campo elétrico
+378,Fluxo magnético
+379,Indutância
+380,Real qualificado
+381,Quantidade (Eq)
+382,Frequência
+384,Quantidade (mol)
+385,Massa (UI)
+431,persistente
+433,evento
+445,Massa (unidades)
+451,episódico
+497,"Ângulo, plano"
+498,Carga elétrica
+499,Intensidade luminosa
+500,"Ângulo, sólido"
+501,Capacitância elétrica
+502,Condutância elétrica
+503,Densidade de fluxo magnético
+504,Fluxo luminoso
+505,Iluminância
+506,Radioactividade
+507,Proporção
+508,Dose de energia
+521,decréscimo
+522,acréscimo
+523,eliminado
+524,inicial
+526,planeado
+527,adiado
+528,cancelado
+529,agendado
+530,suspenso
+531,abortado
+532,completo
+533,expirado
+534,etapa agendada
+535,iniciar
+536,planear etapa
+537,adiar
+538,restaurar
+539,agendar
+540,iniciar
+541,executar
+542,etapa adiada
+543,etapa activa
+544,suspender
+545,etapa suspensa
+546,retomar
+547,abortar
+548,terminar
+549,tempo esgotado
+550,notificação abortada
+551,notificação concluída
+552,notificação cancelada
+553,incompleto
+586,Taxa de filtração glomerular
+640,real
+648,testemunhado
+655,Energia potencial elétrica
+666,atestação
+669,saúde pública
+670,reembolso
+671,estudo de investigação
+672,interoperabilidade
+685,Poder de refracção
+708,"Taxa de variação, pressão"
+709,Fracção de tempo
+754,"Taxa de variação, frequência"
+755,Arbitrário
+756,Taxa de dose de medicação
+757,Potência espectral
+758,Densidade de potência espectral
+759,Ritmo
+760,Actividade enzimática
+761,Taxa de fluxo (volume) por área
+762,Volume por área
+763,Contagem mitótica
+764,Comprimento por área
+765,Concentração por volume
+800,inativo
+801,abandonado
+802,cuidados de saúde mental
+803,registo de saúde electrónico em openEHR
+804,openEHR demográfico
+805,Sincronização openEHR
+806,openEHR genérico
+807,Registro electrónico médico genérico
+808,Outro
+809,cancelar
+810,reenviar
+811,enviar novo
+812,qualquer alteração
+813,correcção
+814,actualização
+815,relatório
+816,restauração
+817,conversão de formatos

@@ -1,0 +1,251 @@
+concept_id,rubric
+0,self
+3,foetus
+6,donor
+7,maternal grandmother
+8,maternal grandfather
+9,father
+10,mother
+22,partner/spouse
+23,brother
+24,sister
+25,step or half brother
+26,step or half sister
+27,sibling
+28,child
+29,daughter
+31,son
+36,paternal grandfather
+37,paternal grandmother
+38,maternal uncle
+39,maternal aunt
+40,paternal uncle
+41,paternal aunt
+118,<not set>
+119,Concentration
+121,Energy
+122,Length
+123,Loudness
+124,Mass
+125,Pressure
+126,"Flow rate, volume"
+127,Temperature
+128,Time
+129,Volume
+130,Work
+144,maximum
+145,minimum
+146,mean
+147,change
+148,total
+149,variation
+166,cancel
+189,neonate
+193,not specified
+194,asynchronous audiovisual; recorded video
+195,live audiovisual; videoconference; videophone
+196,recorded video
+197,videophone
+198,videoconferencing
+199,asynchronous audio-only; dictated; voice mail
+200,dictated
+201,voice-mail
+202,live audio-only; telephone; internet phone; teleconference
+203,teleconference
+204,telephone
+205,internet telephone
+206,asynchronous text; email; fax; letter; handwritten note; SMS message
+207,email
+208,facsimile/telefax
+209,SMS message
+210,printed/typed letter
+211,handwritten note
+212,live text-only; internet chat; SMS chat; interactive written note
+213,internet chat
+214,SMS chat
+215,interactive written note
+216,face-to-face communication
+217,signing (face-to-face)
+218,signing over video
+219,physically present
+220,physically remote
+221,translated text
+222,interpreted audio-only
+223,interpreted face-to-face communication
+224,interpreted video communication
+225,home
+227,emergency care
+228,primary medical care
+229,primary nursing care
+230,primary allied health care
+231,midwifery care
+232,secondary medical care
+233,secondary nursing care
+234,secondary allied health care
+235,complementary health care
+236,dental care
+237,nursing home care
+238,other care
+240,signed
+245,active
+249,creation
+250,amendment
+251,modification
+252,synthesis
+253,unknown
+254,parent
+255,biological mother
+256,biological father
+257,cousin
+258,adoptive mother
+259,adoptive father
+260,adopted son
+261,adopted daughter
+262,step mother
+263,step father
+264,guardian
+265,cohabitee
+267,mode
+268,median
+271,no information
+272,masked
+273,not applicable
+334,Electric current
+335,Area
+336,Specific volume
+337,Specific surface
+338,Velocity
+339,Acceleration
+340,Momentum
+341,"Velocity, angular"
+342,"Acceleration, angular"
+343,"Momentum, angular"
+344,"Moment inertia, area"
+345,"Moment inertia, mass"
+346,Momentum flow rate
+347,"Flow rate, mass"
+348,"Flux, mass"
+349,Mass per area
+350,Density
+351,"Flow rate, mass/volume"
+352,"Flow rate, mass/force"
+354,Specific weight
+355,Force
+356,Surface tension
+357,"Force, body"
+358,Force per mass
+359,Torque
+360,"Viscosity, dynamic"
+361,"Viscosity, kinematic"
+362,Diffusion coefficient
+363,Power
+364,"Energy, linear"
+365,Energy per area
+366,Energy density
+367,"Power, linear"
+368,Power flux
+369,Power density
+370,Specific energy
+371,"Specific heat, gas constant"
+372,Thermal conductivity
+373,Heat transfer coefficient
+374,Electric potential
+375,Resistance
+377,Electric field strength
+378,Magnetic flux
+379,Inductance
+380,Qualified real
+381,Amount (Eq)
+382,Frequency
+384,Amount (mole)
+385,Mass (IU)
+431,persistent
+433,event
+445,Mass (Units)
+451,episodic
+497,"Angle, plane"
+498,Electric charge
+499,Light intensity
+500,"Angle, solid"
+501,Electric capacitance
+502,Electric conductance
+503,Magnetic flux density
+504,Luminous flux
+505,Illuminance
+506,Radioactivity
+507,Proportion
+508,Energy dose
+521,decrease
+522,increase
+523,deleted
+524,initial
+526,planned
+527,postponed
+528,cancelled
+529,scheduled
+530,suspended
+531,aborted
+532,complete
+533,expired
+534,scheduled step
+535,initiate
+536,plan step
+537,postpone
+538,restore
+539,schedule
+540,start
+541,do
+542,postponed step
+543,active step
+544,suspend
+545,suspended step
+546,resume
+547,abort
+548,finish
+549,time out
+550,notify aborted
+551,notify completed
+552,notify cancelled
+553,incomplete
+586,Glomerular filtration rate
+640,actual
+648,witnessed
+655,Electric potential time
+666,attestation
+669,public health
+670,reimbursement
+671,research study
+672,interoperability
+685,Refractive power
+708,"Rate of change, pressure"
+709,Time fraction
+754,"Rate of change, frequency"
+755,Arbitrary
+756,Medication dose rate
+757,Spectral power
+758,Spectral power density
+759,Pace
+760,Enzyme activity
+761,Flow rate (volume) per area
+762,Volume per area
+763,Mitotic count
+764,Length per area
+765,Concentration per volume
+800,inactive
+801,abandoned
+802,mental healthcare
+803,openEHR EHR
+804,openEHR Demographic
+805,openEHR synchronisation
+806,openEHR generic
+807,generic EMR
+808,other
+809,cancel
+810,resend
+811,send new
+812,any change
+813,correction
+814,update
+815,report
+816,restoration
+817,format conversion

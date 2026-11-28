@@ -1,0 +1,256 @@
+code,description
+aa,Afar
+af,Afrikaans
+ak,Akan
+sq,Albanian
+am,Amharic
+ar,Arabic
+ar-sa,Arabic (Saudi Arabia)
+ar-iq,Arabic (Iraq)
+ar-eg,Arabic (Egypt)
+ar-ly,Arabic (Libya)
+ar-dz,Arabic (Algeria)
+ar-ma,Arabic (Morocco)
+ar-tn,Arabic (Tunisia)
+ar-om,Arabic (Oman)
+ar-ye,Arabic (Yemen)
+ar-sy,Arabic (Syria)
+ar-jo,Arabic (Jordan)
+ar-lb,Arabic (Lebanon)
+ar-kw,Arabic (Kuwait)
+ar-ae,Arabic (U.A.E.)
+ar-bh,Arabic (Bahrain)
+ar-qa,Arabic (Qatar)
+an,Aragonese
+hy,Armenian
+as,Assamese
+av,"Avaric, Avar"
+ay,Aymara
+az,"Azerbaijani, Azeri"
+bm,Bambara
+ba,Bashkir
+eu,Basque
+be,Belarusian
+bn,"Bengali, Bangla"
+bi,Bislama
+bs,Bosnian
+br,Breton
+bg,Bulgarian
+my,"Burmese, Myanmar"
+ca,"Catalan, Valencian"
+ch,Chamorro
+ce,Chechen
+ny,"Chichewa, Chewa, Nyanja"
+zh,Chinese
+zh-tw,Chinese (Taiwan)
+zh-cn,Chinese (PRC)
+zh-hk,Chinese (Hong Kong SAR)
+zh-sg,Chinese (Singapore)
+zh-mo,Chinese (Macau)
+cv,Chuvash
+kw,Cornish
+co,Corsican
+cr,Cree
+hr,Croatian
+hr-ba,Croatian (Bosnia and Herzegovina)
+cs,Czech
+da,Danish
+dv,"Divehi, Dhivehi, Maldivian"
+nl,Dutch
+nl-be,Dutch (Belgium)
+dz,Dzongkha
+en,English
+en-us,English (United States)
+en-gb,English (United Kingdom)
+en-au,English (Australia)
+en-ca,English (Canada)
+en-nz,English (New Zealand)
+en-ie,English (Ireland)
+en-za,English (South Africa)
+en-jm,English (Jamaica)
+en-cb,English (Caribbean)
+en-bz,English (Belize)
+en-tt,English (Trinidad and Tobago)
+en-ph,English (Republic of the Philippines)
+en-zw,English (Zimbabwe)
+eo,Esperanto
+et,Estonian
+ee,Ewe
+fo,Faroese
+fj,Fijian
+fi,Finnish
+fr,French
+fr-be,French (Belgium)
+fr-ca,French (Canada)
+fr-ch,French (Switzerland)
+fr-lu,French (Luxembourg)
+fr-mc,French (Principality of Monaco)
+fy,"Frisian, Western Frisian"
+ff,"Fulah, Fulani"
+gd,"Gaelic, Scottish Gaelic"
+gd-ie,Gaelic (Ireland)
+gl,Galician
+lg,Ganda
+ka,Georgian
+de,German
+de-ch,German (Switzerland)
+de-at,German (Austria)
+de-lu,German (Luxembourg)
+de-li,German (Liechtenstein)
+el,Greek
+kl,"Kalaallisut, Greenlandic"
+gn,Guarani
+gu,Gujarati
+ht,"Haitian, Haitian Creole"
+ha,Hausa
+he,Hebrew
+hz,Herero
+hi,Hindi
+ho,"Hiri Motu, Pidgin Motu"
+hu,Hungarian
+is,Icelandic
+ig,Igbo
+id,Indonesian
+iu,Inuktitut
+ik,Inupiaq
+ga,Irish
+it,Italian
+it-ch,Italian (Switzerland)
+ja,Japanese
+jv,Javanese
+kn,Kannada
+kr,Kanuri
+ks,Kashmiri
+kk,Kazakh
+km,"Central Khmer, Cambodian"
+ki,"Kikuyu, Gikuyu"
+rw,Kinyarwanda
+ky,"Kirghiz, Kyrgyz"
+kv,Komi
+kg,Kongo
+ko,Korean
+kj,"Kuanyama, Kwanyama"
+ku,Kurdish
+lo,Lao
+la,Latin
+lv,Latvian
+li,"Limburgan, Limburger, Limburgish"
+ln,Lingala
+lt,Lithuanian
+lu,"Luba-Katanga, Luba-Shaba"
+lb,"Luxembourgish, Letzeburgesch"
+mk,Macedonian
+mg,Malagasy
+ms,Malay
+ml,Malayalam
+mt,Maltese
+gv,Manx
+mi,Maori
+mr,Marathi
+mh,Marshallese
+mn,Mongolian
+na,"Nauru, Nauruan"
+nv,"Navajo, Navaho"
+nd,North Ndebele
+nr,South Ndebele
+ng,Ndonga
+ne,Nepali
+nb,Norwegian Bokmal
+nn,Norwegian Nynorsk
+ii,"Sichuan Yi, Nuosu, Northern Yi, Liangshan Yi"
+oc,Occitan
+oj,"Ojibwa, Ojibwe"
+or,"Oriya, Odia"
+om,Oromo
+os,"Ossetian, Ossetic"
+ps,"Pashto, Pushto"
+fa,"Persian, Farsi"
+pl,Polish
+pt,Portuguese
+pt-br,Portuguese (Brazil)
+pt-pt,Portuguese (Portugal)
+pa,"Punjabi, Panjabi"
+qu,Quechua
+qu-bo,Quechua (Bolivia)
+qu-ec,Quechua (Ecuador)
+qu-pe,Quechua (Peru)
+ro,Romanian
+ro-md,Romanian (Moldova)
+ro-mo,Romanian (Moldavia) - DEPRECATED (MO is Macao; use ro-md)
+rm,"Romansh, Rhaeto-Romanic"
+rn,"Rundi, Kirundi"
+ru,Russian
+ru-md,Russian (Moldova)
+ru-mo,Russian (Moldavia) - DEPRECATED (MO is Macao; use ru-md)
+se,Northern Sami
+sz,"Sami (Lappish) - DEPRECATED (use se, Northern Sami)"
+sm,Samoan
+sg,Sango
+sc,Sardinian
+sr,Serbian
+sr-ba,Serbian (Bosnia and Herzegovina)
+sb,Serbian - DEPRECATED (use sr)
+sn,Shona
+sd,Sindhi
+si,"Sinhala, Sinhalese"
+sk,Slovak
+sl,"Slovenian, Slovene"
+so,Somali
+st,"Southern Sotho, Sesotho, Sutu"
+es,"Spanish, Castilian"
+es-mx,Spanish (Mexico)
+es-gt,Spanish (Guatemala)
+es-cr,Spanish (Costa Rica)
+es-pa,Spanish (Panama)
+es-do,Spanish (Dominican Republic)
+es-ve,Spanish (Venezuela)
+es-co,Spanish (Colombia)
+es-pe,Spanish (Peru)
+es-ar,Spanish (Argentina)
+es-ec,Spanish (Ecuador)
+es-cl,Spanish (Chile)
+es-uy,Spanish (Uruguay)
+es-py,Spanish (Paraguay)
+es-bo,Spanish (Bolivia)
+es-sv,Spanish (El Salvador)
+es-hn,Spanish (Honduras)
+es-ni,Spanish (Nicaragua)
+es-pr,Spanish (Puerto Rico)
+su,Sundanese
+sx,Sutu - DEPRECATED (use st)
+sw,Swahili
+ss,"Swati, Swazi"
+sv,Swedish
+sv-fi,Swedish (Finland)
+tl,Tagalog
+ty,Tahitian
+tg,Tajik
+ta,Tamil
+tt,Tatar
+te,Telugu
+th,Thai
+bo,Tibetan
+ti,Tigrinya
+to,"Tonga, Tongan"
+ts,Tsonga
+tn,Tswana
+tr,Turkish
+tk,Turkmen
+tw,Twi
+ug,"Uighur, Uyghur"
+uk,Ukrainian
+ur,Urdu
+uz,Uzbek
+ve,Venda
+vi,Vietnamese
+wa,Walloon
+cy,Welsh
+cy-gb,Welsh (United Kingdom)
+cy-ar,Welsh (Argentina)
+wo,Wolof
+xh,Xhosa
+yi,Yiddish
+ji,Yiddish - DEPRECATED (use yi)
+yo,Yoruba
+za,"Zhuang, Chuang"
+zu,Zulu
