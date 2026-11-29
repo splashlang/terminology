@@ -4,8 +4,69 @@ Terminologies repository for SPLASH
 
 == Repository Organisation
 
-At the top of the repository is a file code_systems.csv. This provides various details for various
+At the top of the repository is a file `code_systems.csv`. This provides various details for various
 terminology issuers, such as ISO, HL7 etc. For each issuer, there is a directory (lower-case naming),
 containing terminology content files.
 
+=== Directory layout
 
+----
+code_systems.csv                      registry of issuers and their code systems
+<issuer>/                             one directory per issuer (iso, iana, openehr, ...)
+    code_sets/
+        <code_set>/
+            codes.csv                 codes in the code set
+openehr/
+    code_sets/
+        <code_set>/
+            codes.csv
+    terminology/
+        descriptions-<lang>.csv       concept rubrics, one file per language
+    value_sets/
+        <value_set>/
+            definition.csv            concepts in the value set
+----
+
+Current content:
+
+[cols="1,3"]
+|===
+|Directory |Contents
+
+|`iso/code_sets/`
+|`iso_3166-1-alpha2` (country codes), `iso_639-1` (language codes)
+
+|`iana/code_sets/`
+|`media-types`, `character-sets`
+
+|`openehr/code_sets/`
+|`compression_algorithms`, `integrity_check_algorithms`, `normal_statuses`
+
+|`openehr/terminology/`
+|`descriptions-en.csv`, `-es`, `-ja`, `-pt`, `-zh`
+
+|`openehr/value_sets/`
+|`attestation_reason`, `audit_change_type`, `composition_category`, `event_math_function`,
+`extract_action_type`, `extract_content_type`, `extract_update_trigger_event_type`,
+`instruction_states`, `instruction_transitions`, `null_flavours`, `participation_function`,
+`participation_mode`, `property`, `setting`, `subject_relationship`, `term_mapping_purpose`,
+`version_lifecycle_state`
+|===
+
+=== File formats
+
+All files are UTF-8 CSV with a header row and LF line endings.
+
+`code_systems.csv`::
+`issuer, code_namespace, terminology_uri, terminology_code_uri_root, description, map-fhir`
+
+`codes.csv` (code sets)::
+`code, description` -- the code itself is the identifier; `description` may be empty.
+
+`descriptions-<lang>.csv`::
+`concept_id, rubric` -- the rubric (display text) of each openEHR concept in the language `<lang>`
+(ISO 639-1 code). Every language file covers the same set of concept ids.
+
+`definition.csv` (value sets)::
+`concept` -- the ids of the concepts in the value set, in order. Rubrics are found in the
+`descriptions-<lang>.csv` files.
